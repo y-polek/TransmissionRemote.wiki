@@ -1,4 +1,3 @@
-# How to configure Transmission Remote
 To configure the app you have to fill in following fields:  
 
 1. Server name - you can enter any text you wish.  
